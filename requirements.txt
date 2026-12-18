@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+pandas>=1.5
+numpy>=1.23
+scipy>=1.10
+matplotlib>=3.6
